@@ -1,0 +1,8 @@
+{
+  "name": "TechX TimeOS",
+  "description": "A futuristic, AI-powered daily task tracker with glassmorphism UI, smart time blocking, and habit tracking.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
